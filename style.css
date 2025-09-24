@@ -1,0 +1,610 @@
+/* Testimonials Section */
+.testimonials-section {
+    max-width: 1100px;
+    margin: 3.5rem auto 2.5rem auto;
+    padding: 2.5rem 2vw 2rem 2vw;
+    background: transparent;
+    border-radius: 2rem;
+    box-shadow: 0 4px 24px #0002;
+    text-align: center;
+}
+.testimonials-title {
+    font-size: 2rem;
+    color: #43cea2;
+    margin-bottom: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 0 #185a9d, 0 2px 8px #0006;
+}
+.testimonials-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: center;
+    align-items: stretch;
+}
+.testimonial {
+    background-color: rgba(255, 255, 255, 0.13);
+    color: #222;
+    border-radius: 1.2rem;
+    box-shadow: 0 4px 16px #0001;
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    width: 320px;
+    min-width: 220px;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.08rem;
+    font-style: italic;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+.testimonial:hover {
+    box-shadow: 0 8px 32px #0003;
+    transform: translateY(-6px) scale(1.04);
+    z-index: 2;
+}
+.testimonial-quote {
+    margin-bottom: 1.1rem;
+    color: #185a9d;
+    font-size: 1.13rem;
+    font-style: italic;
+}
+.testimonial-user {
+    color: #555;
+    font-size: 1rem;
+    font-style: normal;
+}
+
+/* Newsletter Signup Section */
+.newsletter-section {
+    max-width: 600px;
+    margin: 3rem auto 2.5rem auto;
+    padding: 2rem 2vw 2rem 2vw;
+    background: transparent;
+    border-radius: 2rem;
+    box-shadow: 0 4px 24px #0002;
+    text-align: center;
+}
+.newsletter-title {
+    font-size: 1.5rem;
+    color: #43cea2;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+.newsletter-input {
+    padding: 0.7rem 1.2rem;
+    border-radius: 2rem;
+    border: none;
+    font-size: 1.1rem;
+    outline: none;
+    min-width: 180px;
+    max-width: 260px;
+}
+.newsletter-btn {
+    padding: 0.7rem 1.7rem;
+    border-radius: 2rem;
+    border: none;
+    background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+.newsletter-btn:hover {
+    background: linear-gradient(90deg, #185a9d 0%, #43cea2 100%);
+    color: #0a2342;
+    transform: translateY(-2px) scale(1.04);
+}
+.newsletter-desc {
+    color: #e0f7fa;
+    font-size: 1rem;
+}
+
+/* Footer */
+.footer {
+    background: #13294b;
+    color: #fff;
+    padding: 0.6rem 1vw 0.3rem 1vw;
+    text-align: center;
+    border-radius: 0;
+    margin-top: auto;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    bottom: 0;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.footer-links {
+    margin-bottom: 0.2rem;
+}
+.footer-links a {
+    color: #43cea2;
+    margin: 0 1.2rem;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.08rem;
+    transition: color 0.2s;
+}
+.footer-links a:hover {
+    color: #fffbe7;
+}
+.footer-social {
+    margin-bottom: 0.2rem;
+}
+.footer-social a {
+    margin: 0 0.5rem;
+    display: inline-block;
+    vertical-align: middle;
+}
+.footer-social img {
+    width: 28px;
+    height: 28px;
+    filter: drop-shadow(0 2px 8px #43cea299);
+    opacity: 0.85;
+    transition: filter 0.2s, opacity 0.2s;
+}
+.footer-social img:hover {
+    filter: none;
+    opacity: 1;
+}
+.footer-copy {
+    color: #e0f7fa;
+    font-size: 0.92rem;
+    margin-top: 0.1rem;
+}
+html, body {
+    height: 100%;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #0a2342 0%, #1e3c72 40%, #185a9d 70%, #43cea2 100%);
+}
+main, .main-flex, .features-section, .testimonials-section, .social-proof-section, .newsletter-section {
+    flex-shrink: 0;
+}
+.footer {
+    flex-shrink: 0;
+    margin-top: auto;
+}
+@media (max-width: 900px) {
+    .testimonials-list {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+    .testimonial {
+        width: 95vw;
+        max-width: 400px;
+    }
+    .social-proof-logos {
+        gap: 1.2rem;
+    }
+}
+/* Comics Section Title */
+.comics-title {
+    font-size: 2rem;
+    color: #43cea2;
+    margin: 2.2rem 0 1.5rem 3vw;
+    text-align: left;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 0 #185a9d, 0 2px 8px #0006;
+    max-width: 900px;
+}
+/* Features Section */
+.features-section {
+    max-width: 1200px;
+    margin: 3.5rem auto 2.5rem auto;
+    padding: 2.5rem 2vw 2rem 2vw;
+    background: rgba(10,35,66,0.85);
+    border-radius: 2rem;
+    box-shadow: 0 4px 24px #0002;
+    text-align: center;
+}
+.features-title {
+    font-size: 2.1rem;
+    color: #43cea2;
+    margin-bottom: 2.2rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-shadow: 1px 2px 0 #185a9d, 0 2px 8px #0006;
+}
+.features-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: center;
+    align-items: stretch;
+}
+.feature {
+    background: #fffbe7;
+    color: #222;
+    border-radius: 1.2rem;
+    box-shadow: 0 4px 16px #0001;
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    width: 260px;
+    min-width: 220px;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+.feature:hover {
+    box-shadow: 0 8px 32px #0003;
+    transform: translateY(-6px) scale(1.04);
+    z-index: 2;
+}
+.feature-icon {
+    margin-bottom: 1.1rem;
+}
+.feature-icon img {
+    width: 54px;
+    height: 54px;
+    filter: drop-shadow(0 2px 8px #43cea299);
+}
+.feature-text h3 {
+    font-size: 1.18rem;
+    color: #185a9d;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+.feature-text p {
+    font-size: 1.01rem;
+    color: #333;
+    margin: 0;
+}
+@media (max-width: 900px) {
+    .features-list {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+    .feature {
+        width: 95vw;
+        max-width: 400px;
+    }
+}
+/* Fade-in animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Comic note hover effect */
+.comic-note {
+    /* ...existing code... */
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+.comic-note:hover {
+    box-shadow: 0 12px 36px 0 #0004, 0 4px 0 #f7d358;
+    transform: scale(1.04) rotate(-1deg);
+    z-index: 2;
+}
+
+.comic-img {
+    /* ...existing code... */
+    transition: box-shadow 0.3s, transform 0.3s, filter 0.3s;
+}
+.comic-img:hover {
+    box-shadow: 0 8px 32px #0003;
+    filter: brightness(1.08) saturate(1.1);
+    transform: scale(1.04);
+}
+
+/* Hero illustration */
+.hero-illustration {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto 1.5rem auto;
+    display: block;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 24px #0002;
+    animation: fadeInUp 1.2s 0.2s ease-out both;
+}
+
+/* Responsive improvements */
+@media (max-width: 900px) {
+    .main-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 2rem 1vw 1.5rem 1vw;
+    }
+    .comics-section {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 98vw;
+    }
+    .hero {
+        margin: 0 auto;
+        text-align: center;
+        min-width: 0;
+        max-width: 98vw;
+    }
+    .hero-illustration {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-flex {
+        padding: 1rem 0.2rem 1rem 0.2rem;
+    }
+    .hero {
+        padding: 1.5rem 0.7rem;
+        min-width: 0;
+        max-width: 98vw;
+    }
+    .comics-section {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+    .comic-note {
+        width: 95vw;
+        min-width: 0;
+        max-width: 340px;
+    }
+}
+/* CTA Button Styles */
+.cta-btn {
+    display: inline-block;
+    margin-top: 1.2rem;
+    padding: 0.95rem 2.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+    border: none;
+    border-radius: 2.5rem;
+    box-shadow: 0 4px 16px 0 #0003;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.cta-btn:hover {
+    background: linear-gradient(90deg, #185a9d 0%, #43cea2 100%);
+    color: #0a2342;
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 8px 32px 0 #0004;
+}
+/* cre8te landing page styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    background: linear-gradient(135deg, #0a2342 0%, #185a9d 50%, #43cea2 100%);
+    color: #fff;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    width: 1429px;
+    background: rgba(10, 35, 66, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 3vw;
+    z-index: 10;
+    box-shadow: 0 2px 12px 0 rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-family: 'Pacifico', cursive, 'Segoe Script', sans-serif;
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    color: #43cea2;
+    text-shadow: 2px 2px 0 #185a9d, 0 2px 8px #0008;
+    font-weight: bold;
+    user-select: none;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-btn {
+    background: linear-gradient(90deg, #185a9d 60%, #43cea2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 2rem;
+    padding: 0.7rem 1.7rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 2px 8px 0 #0002;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.nav-btn:hover {
+    background: #43cea2;
+    color: #0a2342;
+    transform: translateY(-2px) scale(1.04);
+}
+
+.main-flex {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2.5rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3rem 2vw 2rem 2vw;
+    box-sizing: border-box;
+}
+
+.hero {
+    max-width: 420px;
+    min-width: 320px;
+    background: rgba(10,35,66,0.85);
+    border-radius: 2.5rem;
+    box-shadow: 0 8px 32px 0 #0004;
+    padding: 2.5rem 2rem 2rem 2rem;
+    text-align: left;
+    margin: 0;
+    align-self: flex-start;
+}
+
+.hero-right {
+    margin-left: 2.5rem;
+    margin-top: 2.5rem;
+    margin-right: 0;
+}
+
+.hero-title {
+    font-size: 2.7rem;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    color: #43cea2;
+    letter-spacing: 1.5px;
+    text-shadow: 1px 2px 0 #185a9d, 0 2px 8px #0006;
+}
+
+.hero-desc {
+    font-size: 1.25rem;
+    color: #e0f7fa;
+    margin-bottom: 2.5rem;
+    line-height: 1.7;
+}
+
+.comics-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.2rem;
+    justify-items: center;
+    align-items: start;
+    max-width: 800px;
+    margin: 0;
+}
+
+.comic-note {
+    background: #fffbe7;
+    color: #222;
+    border-radius: 1.2rem 1.2rem 1.2rem 0.5rem;
+    box-shadow: 0 6px 24px 0 #0002, 0 2px 0 #f7d358;
+    width: 220px;
+    min-height: 320px;
+    padding: 1.2rem 1.1rem 1.1rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    transform: rotate(-2deg);
+    margin-bottom: 1.5rem;
+}
+.comic-note:before {
+    content: '';
+    position: absolute;
+    top: 0.7rem;
+    left: 1.2rem;
+    width: 40px;
+    height: 8px;
+    background: #f7d358;
+    border-radius: 4px;
+    opacity: 0.7;
+}
+.comic-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 0.7rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px #0001;
+}
+.comic-title {
+    color: #fff;
+    background: rgba(30, 60, 114, 0.85);
+    padding: 0.3em 0.7em;
+    border-radius: 0.5em;
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-align: center;
+    margin-bottom: 0.4rem;
+    box-shadow: 0 2px 8px #0003;
+}
+.comic-author {
+    color: #ffd700;
+    background: rgba(30, 60, 114, 0.7);
+    padding: 0.2em 0.6em;
+    border-radius: 0.4em;
+    font-size: 1rem;
+    text-align: center;
+    margin-bottom: 0.2rem;
+    box-shadow: 0 1px 4px #0002;
+}
+@media (max-width: 1100px) {
+    .main-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        padding: 2rem 1vw 1.5rem 1vw;
+    }
+    .comics-section {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 98vw;
+    }
+    .hero {
+        margin: 0 auto;
+        text-align: center;
+    }
+}
+body {
+  background: linear-gradient(120deg, #1e3c72 0%, #2a5298 50%, #6dd5ed 100%) !important;
+  color: #fff;
+}
+
+.testimonials-section,
+.newsletter-section,
+.footer,
+.features-section,
+.feature,
+.hero,
+.comic-note {
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #222;
+}
+
+.footer {
+  border-radius: 0;
+}
+
+/* Make sure headings and important text pop */
+h1, h2, h3, .logo, .hero-title {
+  color: #1e3c72;
+  text-shadow: 0 2px 8px #fff8;
+}
